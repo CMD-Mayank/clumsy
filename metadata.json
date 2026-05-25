@@ -1,0 +1,6 @@
+{
+  "name": "SHRAYA 🎀 STREAM",
+  "description": "A functional streaming clone using OMDb API and CodeSpecters embed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
