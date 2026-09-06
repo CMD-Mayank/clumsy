@@ -1,6 +1,6 @@
 {
   "name": "SHRAYA 🎀 STREAM",
-  "description": "A functional streaming clone using OMDb API and CodeSpecters embed.",
+  "description": "A private cinema & Pinterest-aesthetic streaming room curated with love for Shraya.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
